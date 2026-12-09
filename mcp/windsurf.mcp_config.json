@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "coinpred": {
+      "serverUrl": "https://coinpred.com/mcp",
+      "headers": {
+        "Authorization": "Bearer cpk_YOUR_KEY"
+      }
+    }
+  }
+}

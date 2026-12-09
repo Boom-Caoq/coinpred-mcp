@@ -1,0 +1,3 @@
+[mcp_servers.coinpred]
+url = "https://coinpred.com/mcp"
+http_headers = { "Authorization" = "Bearer cpk_YOUR_KEY" }

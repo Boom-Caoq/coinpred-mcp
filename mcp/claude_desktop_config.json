@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "coinpred": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://coinpred.com/mcp",
+        "--header",
+        "Authorization:${AUTH_HEADER}"
+      ],
+      "env": {
+        "AUTH_HEADER": "Bearer cpk_YOUR_KEY"
+      }
+    }
+  }
+}

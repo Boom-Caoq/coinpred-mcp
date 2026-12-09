@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.coinpred/mcp",
+  "title": "Coinpred",
+  "description": "Crypto market data and Signal Lab analysis for WEEX USDT perpetuals, plus Kronos forecasts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://coinpred.com/developers/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://coinpred.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key from https://coinpred.com/developers/",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
